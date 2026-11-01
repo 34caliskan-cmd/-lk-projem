@@ -1,2 +1,2 @@
 # -lk-projem
-“Benim ilk GitHub denemem”
+“Merhaba ben İsmail. Yapay zeka ile işimi hızlandırmayı öğreniyorum.”
